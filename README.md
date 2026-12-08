@@ -9,7 +9,25 @@
 - [Umi Storeroom](https://github.com/G-Raser/umi-storeroom)  
   面向个人生活场景的实体库存管理工具：Web UI + SQLite + MCP，支持多地点 / 存放位置、数量、保质期、低库存提醒、便签和照片。
 
-后续新公开的 Umi / CatTea 项目会继续补到这里，作为统一入口。
+- [尾痕 | CatLog](https://github.com/G-Raser/cat-chat-rescuer)  
+  ChatGPT 对话归档与超长对话抢救工具，包含桌面浏览器扩展和 Android userscript。
+
+- [CatLog MCP](https://github.com/G-Raser/CatLog-MCP)  
+  CatLog 本地归档栈的 MCP 控制层，用稳定工具接口连接本机 Companion 与已经登录 ChatGPT 的浏览器端归档链路。
+
+- [voice-mcp](https://github.com/G-Raser/voice-mcp)  
+  支持自定义声线、ElevenLabs / DashScope 等 provider 与可视化播放面板的 MCP 语音合成服务。
+
+- [AI Companion Time Anchor](https://github.com/G-Raser/ai-companion-time-anchor)  
+  给本地或网页 AI 补上现实时间锚点与间隔感的轻量工具，覆盖 Codex / GPT、Claude Code 和 Web 场景。
+
+- [GPT Thinking Block MCP](https://github.com/G-Raser/gpt-thinking-block-mcp)  
+  给 GPT 增加可见、可折叠、可换皮的思考卡与工作步骤，支持 MCP Apps UI 与多种思考风格。
+
+- [TokenLife MCP](https://github.com/G-Raser/tokenlife-mcp)  
+  让 AI 亲自游玩 TokenLife 文字人生模拟器，并保存 / 载入自己的成长轨迹。
+
+以后新公开的 Umi / CatTea 项目继续补到这里，作为统一入口；仓库转回 private、归档或停止公开时，也同步修正地图状态。
 
 ## Tutorials
 
